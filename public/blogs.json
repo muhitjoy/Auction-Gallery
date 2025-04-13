@@ -1,0 +1,66 @@
+[
+    {
+      "id": 1,
+      "title": "Vintage Polaroid Camera",
+      "description": "Classic 1960s Rolex Submariner in excellent condition.",
+      "currentBidPrice": 12500.00,
+      "timeLeft": "7 Days left",
+      "bidsCount": 14,
+      "image": "https://i.ibb.co.com/fGzNB1BJ/Bid1-min.png"
+    },
+    {
+      "id": 2,
+      "title": "Yamaha Electric Guitar",
+      "description": "First edition of 'To Kill a Mockingbird' signed by Harper Lee.",
+      "currentBidPrice": 3200.50,
+      "timeLeft": "9 Days left",
+      "bidsCount": 8,
+      "image": "https://i.ibb.co.com/d01YMMcZ/Bid2-min.png"
+    },
+    {
+      "id": 3,
+      "title": "Apple MacBook Pro 2022",
+      "description": "19th-century handcrafted oak chest with ornate detailing.",
+      "currentBidPrice": 860.00,
+      "timeLeft": "3 Days left",
+      "bidsCount": 21,
+      "image": "https://i.ibb.co.com/1fFmh3HL/Bid3-min.png"
+    },
+    {
+      "id": 4,
+      "title": "Rolex Submariner Watch",
+      "description": "American-made Fender Strat in sunburst finish, barely used.",
+      "currentBidPrice": 975.25,
+      "timeLeft": "4 Days left",
+      "bidsCount": 10,
+      "image": "https://i.ibb.co.com/KxjQyvS0/Bid4-min.png"
+    },
+    {
+      "id": 5,
+      "title": "Wooden Chair",
+      "description": "Rare original theatrical release poster in mint condition.",
+      "currentBidPrice": 2150.00,
+      "timeLeft": "1 Days left",
+      "bidsCount": 34,
+      "image": "https://i.ibb.co.com/3m4x7Dhb/Bid5-min.png"
+    },
+    {
+      "id": 6,
+      "title": "Rare First Edition Harry Potter",
+      "description": "Ergonomic high-back chair with Italian leather upholstery.",
+      "currentBidPrice": 430.75,
+      "timeLeft": "6 Days left",
+      "bidsCount": 5,
+      "image": "https://i.ibb.co.com/QFFBDg9x/Bid6-min.png"
+    },
+    {
+        "id": 7,
+        "title": "Picasso Lithograph Print",
+        "description": "One of Banksys most iconic and emotionally resonant images.",
+        "currentBidPrice": 526.34,
+        "timeLeft": "2 Days left",
+        "bidsCount": 7,
+        "image": "https://i.ibb.co.com/hJ5Wprw2/Bid7-min.png"
+      }
+  ]
+  
